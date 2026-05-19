@@ -7,7 +7,7 @@ public:
     orang(int pUmur) :
     umur(pUmur)
     {
-        cout << "orang dibuat dengan umur " << umur << "In" << endl;
+        cout << "orang dibuat dengan umur " << umur << "Thn" << endl;
     }
 };
 
