@@ -1,4 +1,4 @@
-#include <tostream>
+#include <iostream>
 using namespace std;
 
 class orang {
@@ -33,7 +33,7 @@ class budi : public pekerja, public pelajar {
 public:
 
     budi(int pUmur) :
-    peker ja(pUmur),
+    pekerja(pUmur),
     pelajar(pUmur),
     orang(pUmur) //hal int dapat dilakukan jika menggunakan virtual
     {
